@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Song Recommendations</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Song Recommendations for '{{query}}'</h1>
+        <ul>
+        {% for song in songs %}
+            <li>{{song['title']}} - {{song['artist']}} ({{song['year']}})</li>
+        {% endfor %}
+        </ul>
+        <a href="/">Go Back</a>
+    </div>
+</body>
+</html>
